@@ -1,16 +1,28 @@
-## Hi there 👋
+### Hi, I'm Giulio 👋
 
-<!--
-**giulio-bindi/giulio-bindi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc student in Strategic Management @ LUISS Guido Carli · BSc Economics &
+Big Data @ Roma Tre
 
-Here are some ideas to get you started:
+I work at the intersection of data analysis and business strategy —
+econometrics, network analysis, and quantitative modeling applied to
+strategy and corporate finance questions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm working on
+
+- 📊 **[R Analytics Portfolio](https://github.com/giulio-bindi/r)** — patent co-invention networks (BSc research), panel econometrics on EU biotech policy, corporate finance / TSR analysis
+- 🗄️ **[SQL Portfolio](https://github.com/giulio-bindi/SQL)** — health-economics risk stratification and cost-driver analysis
+- 🤖 **[Claude Skills](https://github.com/giulio-bindi/Skills)** — custom AI skill packages for content design and digital marketing workflows
+
+### Background
+
+I did statistical research at Università Roma Tre using patent data to
+study global technological innovation trends. That work is the analytical
+foundation I now bring to business strategy questions at LUISS.
+
+### Tools
+
+R (tidyverse, plm, igraph) · SQL
+
+### Get in touch
+
+📫 [LinkedIn](https://www.linkedin.com/in/giulio-bindi-a5b380385)
