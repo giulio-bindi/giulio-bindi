@@ -9,7 +9,7 @@ strategy and corporate finance questions.
 
 ### What I'm working on
 
-- 📊 **[R Analytics Portfolio](https://github.com/giulio-bindi/r)** — patent co-invention networks (BSc research), panel econometrics on EU biotech policy, corporate finance / TSR analysis
+- 📊 **[R Analytics Portfolio](https://github.com/giulio-bindi/.r)** — patent co-invention networks (BSc research), panel econometrics on EU biotech policy, corporate finance / TSR analysis
 - 🗄️ **[SQL Portfolio](https://github.com/giulio-bindi/SQL)** — health-economics risk stratification and cost-driver analysis
 - 🤖 **[Claude Skills](https://github.com/giulio-bindi/Skills)** — custom AI skill packages for content design and digital marketing workflows
 
